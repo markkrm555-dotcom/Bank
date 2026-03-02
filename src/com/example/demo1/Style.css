@@ -1,0 +1,49 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+
+.root {
+    -fx-font-family: Arial, sans-serif;
+    -fx-background-color: #66ccff;
+    -fx-font-size: 20px;
+}
+
+
+
+
+.button {
+    -fx-background-color: #4CAF50;
+    -fx-text-fill: white;
+    -fx-font-size: 20px;
+    -fx-border-radius: 5px;
+}
+
+
+
+
+.text-field {
+    -fx-padding: 10px;
+    -fx-border-radius: 5px;
+    -fx-border-color: #ccc;
+}
+
+
+
+
+
+#b{
+    
+    -fx-background-color: #0033ff;
+}
+
+#a{
+    -fx-text-fill: #000000;
+    -fx-background-color: #fff;
+}
+
+
+#d{
+    
+    -fx-background-color: #ff3300;
+}
